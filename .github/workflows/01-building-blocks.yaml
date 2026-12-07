@@ -24,3 +24,7 @@ jobs:
 
       - name: Say goodbye
         run: echo "Goodbye!"
+
+      - name: Say goodbye anyway
+        if: always()
+        run: echo "Goodbye!"
