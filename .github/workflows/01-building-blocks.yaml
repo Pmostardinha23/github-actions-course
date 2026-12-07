@@ -1,8 +1,6 @@
 name: 01 - Building Blocks
 on:
   push:
-    paths:
-      - '.github/workflows/01.yml'
     branches:
         - main
   workflow_dispatch:
