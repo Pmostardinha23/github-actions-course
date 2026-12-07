@@ -1,0 +1,24 @@
+name: 01 - Building Blocks
+on:
+  push:
+    paths:
+      - '.github/workflows/01.yml'
+    branches:
+        - main
+  workflow_dispatch:
+
+jobs:
+  echo-hello-world:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+      - name: Say hello
+        run: echo "Hello, World!"
+  echo-goodbye-world:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+      - name: Say goodbye
+        run: echo "Goodbye!"
