@@ -1,0 +1,24 @@
+name: 04 - Using Actions
+
+on:
+  push:
+    branches:
+      - main
+#   pull_request:
+#     branches:
+#       - main
+#   schedule:
+#     - cron: '*/5 * * * *' 
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v7
+      - name: Printing Folders
+        run: |
+          echo "Printing folders in the repository:"
+          ls -R
+        
