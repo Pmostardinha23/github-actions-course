@@ -1,0 +1,32 @@
+name: 03 - Workflow Runners
+
+on:
+  push:
+    branches:
+      - main
+#   pull_request:
+#     branches:
+#       - main
+#   schedule:
+#     - cron: '*/5 * * * *' 
+  workflow_dispatch:
+
+jobs:
+  ubuntu-echo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Show OS
+        run: |
+          echo "This job is running on a $RUNNER_OS runner."
+  windows-echo:
+    runs-on: windows-latest
+    steps:
+      - name: Show OS
+        shell: bash 
+        run: echo "This job is running on a $RUNNER_OS runner, using bash."
+  mac-echo:
+    runs-on: macos-latest
+    steps:
+      - name: Show OS
+        run: |
+          echo "This job is running on a $RUNNER_OS runner."
